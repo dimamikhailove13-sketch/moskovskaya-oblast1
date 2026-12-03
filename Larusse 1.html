@@ -1,0 +1,136 @@
+ <!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Московская область — официальный информационный портал</title>
+    <style>
+        :root {
+            --primary: #2b5e3a; /* зелёный оттенок, ассоциируется с Подмосковьем */
+            --secondary: #f4f4f4;
+            --text: #333;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            padding: 1rem 0;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 2rem 0;
+        }
+        h1, h2 {
+            color: var(--primary);
+        }
+        .hero {
+            background-color: var(--secondary);
+            padding: 2rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .feature-card {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            border-radius: 6px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 1rem 0;
+            text-align: center;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="about.html">О регионе</a></li>
+                    <li><a href="services.html">Услуги и мероприятия</a></li>
+                    <li><a href="contact.html">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h1>Добро пожаловать в Московскую область</h1>
+            <p>Подмосковье — это сочетание богатой истории, развитой инфраструктуры и живописной природы. Узнайте больше о регионе, его городах, достопримечательностях и возможностях для жизни и отдыха.</p>
+        </section>
+
+        <section>
+            <h2>Ключевые особенности региона</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🏙 Развитая инфраструктура</h3>
+                    <p>Близость к Москве, современные транспортные узлы, школы, больницы и торговые центры делают жизнь в Подмосковье комфортной.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🌿 Природные богатства</h3>
+                    <p>Леса, реки, озёра и заповедники — Подмосковье идеально подходит для активного отдыха, рыбалки и прогулок на природе.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>📜 Историческое наследие</h3>
+                    <p>Древние города, монастыри, усадьбы и музеи хранят многовековую историю региона. Здесь каждый найдёт что-то интересное для себя.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 2rem;">
+            <h2>Популярные города Подмосковья</h2>
+            <ul>
+                <li><strong>Балашиха</strong> — крупнейший город области, важный промышленный и культурный центр.</li>
+                <li><strong>Химки</strong> — динамично развивающийся город рядом с аэропортом Шереметьево.</li>
+                <li><strong>Королёв</strong> — космическая столица России, центр ракетно-космической промышленности.</li>
+                <li><strong>Подольск</strong> — старинный город с богатой историей и развитой промышленностью.</li>
+                <li><strong>Одинцово</strong> — уютный город с хорошей транспортной доступностью и экологией.</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Сайт о Московской области. Все права защищены.</p>
+            <p>Информация актуальна на момент публикации. Для уточнения данных обращайтесь в официальные источники.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
